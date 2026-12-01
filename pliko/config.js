@@ -16,12 +16,12 @@ const CHARACTERS = [
   { name: "LANDON", image: "images/les4.png",  sound: "insert wav" }, 
   { name: "JASMINE", image: "images/les5.png",  sound: "insert wav" },  
   { name: "CARL", image: "images/les6.png",  sound: "insert wav" },  
-  { name: "CADEN", image: "images/les.png",  sound: "insert wav" },
-  { name: "JJ", image: "images/les2.png",  sound: "insert wav" },  
-  { name: "PHLIP", image: "images/les3.png",  sound: "insert wav" }, 
-  { name: "BEN", image: "images/les4.png", sound: "insert wav" }, 
-  { name: "GAVIN", image: "images/les5.png", sound: "insert wav" },  
-  { name: "JONAH", image: "images/les6.png", sound: "insert wav" },  
+  { name: "CADEN", image: "images/les3.png",  sound: "insert wav" },
+  { name: "JJ", image: "images/les4.png",  sound: "insert wav" },  
+  { name: "PHLIP", image: "images/les5.png",  sound: "insert wav" }, 
+  { name: "BEN", image: "images/les6.png", sound: "insert wav" }, 
+  { name: "GAVIN", image: "images/les.png", sound: "insert wav" },  
+  { name: "JONAH", image: "images/les2.png", sound: "insert wav" },  
   { name: "LES", image: "images/les7.png", sound: "insert wav" }   
 ];
 
