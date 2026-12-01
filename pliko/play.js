@@ -27,7 +27,7 @@
   function setCount(n) { $('countNum').textContent = n; }
   function send(m) { try { if (conn && conn.open) conn.send(m); } catch (e) { /* ignore */ } }
 
-  /* ---------------- wheel (drawn once, rotated with CSS) ---------------- */
+ 
   function drawWheel() {
     const cv = $('wheel'), c = cv.getContext('2d');
     const W = cv.width, M = W / 2, R = M - 10;
@@ -89,7 +89,7 @@
     updateSpin();
     $('result').textContent = '';
     const k = Math.floor(Math.random() * 6);                 // 0-5 pucks
-    const jitter = (Math.random() - 0.5) * 40;               // land somewhere inside the segment
+    const jitter = (Math.random() - 0.5) * 40;               // 
     const target = (((-k * 60 + jitter) % 360) + 360) % 360;
     const cur = ((wheelRot % 360) + 360) % 360;
     const delta = (((target - cur) % 360) + 360) % 360;
@@ -102,7 +102,7 @@
     }, 4300);
   });
 
-  /* ---------------- connecting ---------------- */
+  /* connecting  */
   function fail(msg, forgetCode) {
     clearTimeout(connTimer);
     if (forgetCode) store.set('plinko_code', '');
@@ -143,7 +143,7 @@
   }
 
   function onConnected() {
-    const saved = store.get('plinko_char');              // "CODE:index" — lets you rejoin after a phone sleep
+    const saved = store.get('plinko_char');              // 
     if (saved && saved.split(':')[0] === code) {
       myChar = clampInt(saved.split(':')[1], 0, CHARACTERS.length - 1);
       send({ type: 'pick', pid: pid, char: myChar });
@@ -187,7 +187,7 @@
     }
   });
 
-  /* ---------------- wire up the screens ---------------- */
+  /* screen load */
   $('codeIn').addEventListener('input', function () {
     this.value = this.value.toUpperCase().replace(/[^A-Z0-9]/g, '');
   });

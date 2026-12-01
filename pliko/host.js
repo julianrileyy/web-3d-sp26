@@ -21,7 +21,7 @@ const PUCK_PX = 128;
 
 const $ = id => document.getElementById(id);
 let S = 60, OX = 0, OY = 0;          // pixels per unit, board offset
-let bg = null;                        // pre-drawn background (board, pegs, flowers)
+let bg = null;                        (board, pegs, flowers)
 let started = false;
 let hostChar = 0;                     // character used by SPACE-bar pucks
 let totalDropped = 0;

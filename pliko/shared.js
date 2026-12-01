@@ -1,4 +1,4 @@
-/* Small helpers used by BOTH the host screen and the phones. No need to edit. */
+/* host screen and  phones. */
 
 function isWav(s) {
   return typeof s === 'string' && /\.wav$/i.test(s.trim());
@@ -11,21 +11,20 @@ function clampInt(v, lo, hi) {
 }
 
 function makeCode(n) {
-  const A = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';   // no confusing 0/O/1/I
+  const A = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';   
   let s = '';
   for (let i = 0; i < n; i++) s += A[Math.floor(Math.random() * A.length)];
   return s;
 }
 
-/* Round character picture. If the image file is missing the pastel
-   circle with the character number stays visible instead. */
+/* les pics. */
 function avatarHTML(i, extraClass) {
   const c = CHARACTERS[i];
   return '<div class="char-img ' + (extraClass || '') + '">' + (i + 1) +
     '<img alt="" src="' + c.image + '" onerror="this.style.display=\'none\'"></div>';
 }
 
-/* Grid of all characters. Calls onPick(index) when one is tapped. */
+/* Grid of characters. */
 function buildCharGrid(container, onPick, selected) {
   container.innerHTML = '';
   CHARACTERS.forEach(function (c, i) {

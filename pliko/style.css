@@ -1,4 +1,4 @@
-/* =========================== shared =========================== */
+/* shared  */
 :root { --pink:#ff9ec9; --pink-d:#e0709f; --lav:#c9a7ff; --ink:#6b4a7f; }
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
@@ -23,7 +23,7 @@ p  { margin: .5em 0; }
 .btn:active { transform: scale(.97); }
 .btn:disabled { opacity: .5; cursor: default; }
 
-/* round character picture (image sits on top of a pastel number circle) */
+/* puck pics */
 .char-img {
   position: relative; width: 100%; aspect-ratio: 1 / 1; border-radius: 50%; overflow: hidden;
   display: grid; place-items: center; color: #fff;
@@ -46,7 +46,7 @@ p  { margin: .5em 0; }
 .char-card .cname { font-weight: 700; font-size: .9rem; }
 .char-card.selected { border-color: var(--pink-d); background: #fff0f7; transform: scale(1.05); box-shadow: 0 4px 14px rgba(224, 112, 159, .4); }
 
-/* =========================== host screen =========================== */
+/*host screen*/
 body.host { overflow: hidden; }
 
 #joinCard, #players {
@@ -88,7 +88,7 @@ body.host { overflow: hidden; }
 #popName { font-size: clamp(2.4rem, 8vh, 4.5rem); }
 #popSub  { font-weight: 700; font-size: 1.2rem; }
 
-/* =========================== phone screen =========================== */
+/* phone screen */
 body.phone #app { max-width: 440px; margin: 0 auto; padding: 70px 16px 30px; text-align: center; }
 .screen { display: none; }
 .screen.active { display: block; }
