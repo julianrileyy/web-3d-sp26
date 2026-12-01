@@ -1,28 +1,28 @@
 
 
 const SETTINGS = {
-  FALL_SECONDS: 8,         // every puck takes this long to fall (make your wav files about this long)
-  MILESTONE_EVERY: 20,     // character pop-up after every N pucks dropped (all players together)
-  POPUP_SECONDS: 3,        // how long the pop-up stays on screen
-  STAGGER_MS: 700,         // gap between pucks when the wheel gives someone several
-  ID_PREFIX: "bfplinko-",  // leave alone (used to build the game code)
-  PEER_OPTIONS: {}         // advanced: leave empty to use the free public PeerJS server
+  FALL_SECONDS: 8,         
+  MILESTONE_EVERY: 20,     
+  POPUP_SECONDS: 3,        
+  STAGGER_MS: 700,        
+  ID_PREFIX: "bfplinko-", 
+  PEER_OPTIONS: {}         
 };
 
 const CHARACTERS = [
-  { name: "MX", image: "images/les.png",  sound: "insert wav" },  // character 1
-  { name: "JESSIE", image: "images/les2.png",  sound: "insert wav" },  // character 2
-  { name: "ISAIAH", image: "images/les3.png",  sound: "insert wav" },  // character 3
-  { name: "LANDON", image: "images/les4.png",  sound: "insert wav" },  // character 4
-  { name: "JASMINE", image: "images/les5.png",  sound: "insert wav" },  // character 5
-  { name: "CARL", image: "images/les6.png",  sound: "insert wav" },  // character 6
-  { name: "CADEN", image: "images/les.png",  sound: "insert wav" },  // character 7
-  { name: "JJ", image: "images/les2.png",  sound: "insert wav" },  // character 8
-  { name: "PHLIP", image: "images/les3.png",  sound: "insert wav" },  // character 9
-  { name: "BEN", image: "images/les4.png", sound: "insert wav" },  // character 10
-  { name: "GAVIN", image: "images/les5.png", sound: "insert wav" },  // character 11
-  { name: "JONAH", image: "images/les6.png", sound: "insert wav" },  // character 12
-  { name: "LES", image: "images/les7.png", sound: "insert wav" }   // character 13
+  { name: "MX", image: "images/les.png",  sound: "insert wav" },  
+  { name: "JESSIE", image: "images/les2.png",  sound: "insert wav" }, 
+  { name: "ISAIAH", image: "images/les3.png",  sound: "insert wav" }, 
+  { name: "LANDON", image: "images/les4.png",  sound: "insert wav" }, 
+  { name: "JASMINE", image: "images/les5.png",  sound: "insert wav" },  
+  { name: "CARL", image: "images/les6.png",  sound: "insert wav" },  
+  { name: "CADEN", image: "images/les.png",  sound: "insert wav" },
+  { name: "JJ", image: "images/les2.png",  sound: "insert wav" },  
+  { name: "PHLIP", image: "images/les3.png",  sound: "insert wav" }, 
+  { name: "BEN", image: "images/les4.png", sound: "insert wav" }, 
+  { name: "GAVIN", image: "images/les5.png", sound: "insert wav" },  
+  { name: "JONAH", image: "images/les6.png", sound: "insert wav" },  
+  { name: "LES", image: "images/les7.png", sound: "insert wav" }   
 ];
 
 
